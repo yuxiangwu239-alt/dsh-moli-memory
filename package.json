@@ -1,0 +1,48 @@
+{
+  "name": "dsh-moli-memory",
+  "version": "0.1.0",
+  "description": "Character memory plugin for DeepSeek Harness: decayed recall, appraisal-based emotion slots, two-layer personality (temperament + dispositions), layered forgetting, and session archaeology — all local-first and prefix-cache friendly.",
+  "type": "module",
+  "main": "index.js",
+  "license": "MIT",
+  "keywords": ["dsh", "deepseek-harness", "cordis", "plugin", "memory", "persona", "emotion"],
+  "author": "dsh-moli-memory authors",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yuxiangwu239-alt/dsh-moli-memory.git"
+  },
+  "homepage": "https://github.com/yuxiangwu239-alt/dsh-moli-memory#readme",
+  "icon": "./icon.svg",
+  "scripts": {
+    "test": "node --test"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "LICENSE",
+    "README.md",
+    "src",
+    "scripts",
+    "fixtures",
+    "test"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=22.5.0",
+    "dsh": ">=0.2.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.5 || ^4.1.0",
+    "@deepseek-ai/dsh-tools": ">=0.1.0-rc.5"
+  }
+}

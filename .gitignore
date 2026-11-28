@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.DS_Store
+memory/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+persona_state.json
+state.json

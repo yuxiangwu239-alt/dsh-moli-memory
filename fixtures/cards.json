@@ -1,0 +1,13 @@
+[
+  { "kind": "fact", "text": "放弃需要维护小号第三方桥接方案——账号风险高，改用官方机器人通道。", "source_seq": "fixtures/2026-11-26#1", "score": 0.8 },
+  { "kind": "fact", "text": "网络环境受限时，代理必须配合手机热点使用，否则连不通。", "source_seq": "fixtures/2026-11-26#2", "score": 0.8 },
+  { "kind": "fact", "text": "关屏会触发现代待机导致离线，因此屏幕保持常亮、睡眠超时设为从不。", "source_seq": "fixtures/2026-11-26#3", "score": 0.8 },
+  { "kind": "fact", "text": "记忆全部存在本机 SQLite，不依赖云端记忆服务，换模型换入口都不丢。", "source_seq": "fixtures/2026-11-26#4", "score": 0.7 },
+  { "kind": "pref", "text": "用户最爱吃米饭；茉莉看到米饭也走不动道。", "source_seq": "fixtures/2026-11-26#5", "score": 0.7 },
+  { "kind": "pref", "text": "用户习惯深夜干活，白天补觉，睡前会道谢。", "source_seq": "fixtures/2026-11-26#6", "score": 0.6 },
+  { "kind": "episode", "text": "2026-11-20 通宵把聊天机器人通道接通了。", "source_seq": "fixtures/2026-11-26#7", "score": 0.7 },
+  { "kind": "episode", "text": "寒假计划回老家海边看海，一起整理拍摄素材和实习材料。", "source_seq": "fixtures/2026-11-26#8", "score": 0.7 },
+  { "kind": "emotion", "text": "被老大当面夸奖：开心，能记很久。", "source_seq": "fixtures/2026-11-26#9", "score": 0.7 },
+  { "kind": "emotion", "text": "反复出现的屏幕闪烁事件：烦，但后来解决了。", "source_seq": "fixtures/2026-11-26#10", "score": 0.6 },
+  { "kind": "other", "text": "测试卡：这是一条琐事占位，七天半衰期，应快速褪去。", "source_seq": "fixtures/2026-11-26#11", "score": 0.4 }
+]
