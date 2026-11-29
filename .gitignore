@@ -1,9 +1,1 @@
-node_modules/
-*.log
-.DS_Store
-memory/
-*.sqlite
-*.sqlite-wal
-*.sqlite-shm
-persona_state.json
-state.json
+bm9kZV9tb2R1bGVzLwoqLmxvZwouRFNfU3RvcmUKbWVtb3J5LwoqLnNxbGl0ZQoqLnNxbGl0ZS13YWwKKi5zcWxpdGUtc2htCnBlcnNvbmFfc3RhdGUuanNvbgpzdGF0ZS5qc29uCg==

@@ -1,11 +1,1 @@
-/**
- * 茉莉记忆 · 统一日志
- * 红线5：任何降级必须记警告，禁止静默吞错。
- */
-const TAG = '[dsh-moli-memory]'
-
-export const logger = {
-  info: (...args) => console.log(TAG, ...args),
-  warn: (...args) => console.warn(TAG, ...args),
-  error: (...args) => console.error(TAG, ...args),
-}
+LyoqCiAqIOiMieiOieiusOW/hiDCtyDnu5/kuIDml6Xlv5cKICog57qi57q/Ne+8muS7u+S9lemZjee6p+W/hemhu+iusOitpuWRiu+8jOemgeatoumdmem7mOWQnumUmeOAggogKi8KY29uc3QgVEFHID0gJ1tkc2gtbW9saS1tZW1vcnldJwoKZXhwb3J0IGNvbnN0IGxvZ2dlciA9IHsKICBpbmZvOiAoLi4uYXJncykgPT4gY29uc29sZS5sb2coVEFHLCAuLi5hcmdzKSwKICB3YXJuOiAoLi4uYXJncykgPT4gY29uc29sZS53YXJuKFRBRywgLi4uYXJncyksCiAgZXJyb3I6ICguLi5hcmdzKSA9PiBjb25zb2xlLmVycm9yKFRBRywgLi4uYXJncyksCn0K

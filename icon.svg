@@ -1,15 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
-  <defs>
-    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#8ec5ff"/>
-      <stop offset="1" stop-color="#3b6fd4"/>
-    </linearGradient>
-  </defs>
-  <rect width="128" height="128" rx="26" fill="url(#sea)"/>
-  <path d="M64 88c-16 0-30-9-30-22 0-9 8-15 18-15 4 0 7 1 10 3 3-2 6-3 10-3 10 0 18 6 18 15 0 13-14 22-26 22z" fill="#eaf3ff"/>
-  <path d="M64 30c6 8 6 16 0 22-6-6-6-14 0-22z" fill="#eaf3ff"/>
-  <circle cx="54" cy="70" r="3.5" fill="#2b4d8f"/>
-  <circle cx="74" cy="70" r="3.5" fill="#2b4d8f"/>
-  <path d="M44 52c-8-6-16-6-22-2 6 2 10 6 12 12 4-4 7-7 10-10z" fill="#cfe2ff"/>
-  <path d="M84 52c8-6 16-6 22-2-6 2-10 6-12 12-4-4-7-7-10-10z" fill="#cfe2ff"/>
-</svg>
+PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InNlYSIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM4ZWM1ZmYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjM2I2ZmQ0Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgcng9IjI2IiBmaWxsPSJ1cmwoI3NlYSkiLz4KICA8cGF0aCBkPSJNNjQgODhjLTE2IDAtMzAtOS0zMC0yMiAwLTkgOC0xNSAxOC0xNSA0IDAgNyAxIDEwIDMgMy0yIDYtMyAxMC0zIDEwIDAgMTggNiAxOCAxNSAwIDEzLTE0IDIyLTI2IDIyeiIgZmlsbD0iI2VhZjNmZiIvPgogIDxwYXRoIGQ9Ik02NCAzMGM2IDggNiAxNiAwIDIyLTYtNi02LTE0IDAtMjJ6IiBmaWxsPSIjZWFmM2ZmIi8+CiAgPGNpcmNsZSBjeD0iNTQiIGN5PSI3MCIgcj0iMy41IiBmaWxsPSIjMmI0ZDhmIi8+CiAgPGNpcmNsZSBjeD0iNzQiIGN5PSI3MCIgcj0iMy41IiBmaWxsPSIjMmI0ZDhmIi8+CiAgPHBhdGggZD0iTTQ0IDUyYy04LTYtMTYtNi0yMi0yIDYgMiAxMCA2IDEyIDEyIDQtNCA3LTcgMTAtMTB6IiBmaWxsPSIjY2ZlMmZmIi8+CiAgPHBhdGggZD0iTTg0IDUyYzgtNiAxNi02IDIyLTItNiAyLTEwIDYtMTIgMTItNC00LTctNy0xMC0xMHoiIGZpbGw9IiNjZmUyZmYiLz4KPC9zdmc+Cg==
